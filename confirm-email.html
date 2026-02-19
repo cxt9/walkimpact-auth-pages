@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WalkImpact - אימות דואל</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Rubik', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f8f9ff 0%, #e8f4f8 100%);
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 20px;
+      padding: 48px 36px;
+      max-width: 420px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(139, 95, 191, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+      backdrop-filter: blur(8px);
+    }
+
+    .logo-container {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 24px;
+      background: linear-gradient(135deg, #8b5fbf, #4ecdc4);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(139, 95, 191, 0.25);
+    }
+
+    .logo-text {
+      color: white;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    .brand {
+      font-size: 18px;
+      font-weight: 600;
+      color: #8b5fbf;
+      margin-bottom: 32px;
+    }
+
+    .check-icon {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 24px;
+      background: linear-gradient(135deg, #4ecdc4, #45b7aa);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(78, 205, 196, 0.3);
+    }
+
+    .check-icon svg {
+      width: 36px;
+      height: 36px;
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #2c3e50;
+      margin-bottom: 12px;
+    }
+
+    .message {
+      font-size: 16px;
+      color: #5a6c7d;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    .cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #8b5fbf, #4ecdc4);
+      color: white;
+      padding: 14px 32px;
+      border-radius: 15px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(139, 95, 191, 0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(139, 95, 191, 0.3);
+    }
+
+    .footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: #7f8c8d;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-container">
+      <span class="logo-text">W</span>
+    </div>
+    <div class="brand">WalkImpact</div>
+
+    <div class="check-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"></polyline>
+      </svg>
+    </div>
+
+    <h1>הדואל אומת בהצלחה!</h1>
+    <p class="message">
+      כתובת הדואל שלך אושרה.<br>
+      כעת ניתן לחזור לאפליקציה ולהתחבר.
+    </p>
+
+    <button class="cta" onclick="window.close();">חזרה לאפליקציה</button>
+
+    <p class="footer">ניתן לסגור חלון זה</p>
+  </div>
+</body>
+</html>
