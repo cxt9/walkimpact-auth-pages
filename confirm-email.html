@@ -30,23 +30,13 @@
       backdrop-filter: blur(8px);
     }
 
-    .logo-container {
+    .logo-img {
       width: 80px;
       height: 80px;
       margin: 0 auto 24px;
-      background: linear-gradient(135deg, #8b5fbf, #4ecdc4);
       border-radius: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      object-fit: cover;
       box-shadow: 0 4px 16px rgba(139, 95, 191, 0.25);
-    }
-
-    .logo-text {
-      color: white;
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: -1px;
     }
 
     .brand {
@@ -116,9 +106,7 @@
 </head>
 <body>
   <div class="card">
-    <div class="logo-container">
-      <span class="logo-text">W</span>
-    </div>
+    <img src="newlogo.jpeg" alt="WalkImpact" class="logo-img">
     <div class="brand">WalkImpact</div>
 
     <div class="check-icon">
